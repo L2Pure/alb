@@ -1,0 +1,146 @@
+{
+//  "Preset": "pve",
+  "Preset": "official",
+
+  "Progression": {
+    "NewCharacters": "FairStart"
+  },
+
+  "Islands": {
+    "Enabled": true,
+    "StarterIsland": false,
+    "StarterBuildings": true,
+    "MountGrowthTimeFactor": 1.0,
+    "CropGrowthTimeFactor": 0.5
+  },
+
+  "Combat": {
+    "CaerleonGuardStatMultiplier": 2.0,
+    "RareArtifactDropChance": 0.15,
+    "BossAggroMultiplier": 10.0,
+    "MobAggroMultiplier": 1.0
+  },
+
+  "Caravan": {
+    "Enabled": true,
+    "IntervalMinutes": 60
+  },
+
+  "Arena": {
+    "Enabled": true,
+    "AllowBots": true,
+    "PlayersOnlyMinOnline": 50,
+    "QueueWaitSeconds": 15
+  },
+
+
+  "Network": {
+    "LoginPort": 5055,
+    "GamePort": 5056,
+    "ChatPort": 5057,
+    "BindAddress": "0.0.0.0",
+//    "PublicAddress": "185.195.24.62" // game server address given to clients (default: BindAddress; required with 0.0.0.0)
+//    "PublicAddress": "94.183.189.29"
+    "PublicAddress": "127.0.0.1" // game server address given to clients (default: BindAddress; required with 0.0.0.0)
+  },
+
+  "World": {
+    "LogoutSeconds": 10,
+    "TickMs": 50,
+    "OpenWorldChests": true,
+    "MobAi": true
+  },
+
+  "Rates": {
+    "Fame": 1,
+    "CombatFame": 30,
+    "GatheringFame": 30,
+    "CraftingFame": 30,
+    "Harvest": 30,
+    "Silver": 1,
+    "Loot": 1,
+    "Respawn": 2,
+    "Regrowth": 2
+  },
+
+  "Paths": {
+    //"ClientGameData": "D:/Steam/steamapps/content/app_761890/depot_761891/game/Albion-Online_Data/StreamingAssets/GameData",
+    //"ClientGameData": "/home/Albion/game/Albion-Online_Data/StreamingAssets/GameData",
+    "ClientGameData": "/home/albion/GameData",
+    "Saves": "data",
+    "Content": "content"
+  },
+
+  "Log": {
+    "Level": "Info",
+    "File": "data/server.log"
+  },
+
+  "Accounts": {
+    "LocalAccountLevel": "Admin",
+    "DefaultLevel": "Player",
+    "AutoRegister": true,
+    "Registration": true
+  },
+
+  "Chat": {
+    "Enabled": true,
+    "WorldChannel": true,
+    "MergeLanguageChannels": true,
+    "Announcements": true,
+    "GlobalCooldownMs": 1000,
+    "WhisperCooldownMs": 100,
+    "MaxLineLength": 1000,
+    "StaffTags": true
+  },
+
+  "Pvp": {
+    "Mode": "Official",
+    "LethalDeath": true,
+    "FullLoot": true,
+//    "KnockdownWear": 0,
+    "RespawnCluster": "0000"
+  },
+
+  "Bots": {
+    "Enabled": false,
+    "MaxTotal": 400,
+    "MaxPerMap": 40,
+    "Roads": {
+      "Portals": false
+    }
+  },
+
+  "Corrupted": {
+    "Enabled": false,
+    "OpenWorldPortals": false,
+    "MapsOpenDungeons": false
+  },
+
+  "Hellgates": {
+    "Enabled": false
+  },
+
+  "Roads": {
+    "Enabled": false,
+    "Layers": ["ROYAL"],
+    "Command": "Gm",
+    "Chests": false,
+    "FixedDungeons": false,
+    "TempPortalSeconds": 0
+  },
+
+  "Mists": {
+    "Enabled": false,
+    "OpenWorldWeight": 0,
+    "StaticEntrance": false,
+    "FallbackCluster": "0000",
+    "RespawnCluster": "0000"
+  },
+
+  "Telegram": {
+    "Enabled": false,
+    "BotToken": "",
+    "ChatId": ""
+  }
+}
